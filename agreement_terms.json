@@ -1,0 +1,22 @@
+{
+ "title": "KHAN TRADE",
+ "subtitle": "INSTALLMENT SALE AGREEMENT",
+ "terms_heading": "TERMS & CONDITIONS  (شرائط و ضوابط)",
+ "intro": "This agreement is made on {saledate} between Khan Trade (the “Seller”) and {name}, S/O or W/O {father}, CNIC No. {cnic}, resident of {address}, Phone {phone} (the “Buyer”), for the sale of the item described below on installments.",
+ "terms": [
+  "1۔ خریدار نے مذکورہ چیز کل {total} روپے میں قسطوں پر خریدی ہے۔",
+  "2۔ خریدار نے ایڈوانس کے طور پر {advance} روپے ادا کر دیے ہیں اور بقایا {balance} روپے {plan} ماہانہ اقساط میں ادا کرنے کا پابند ہوگا۔ ہر قسط {monthly} روپے ہوگی۔",
+  "3۔ پہلی قسط {firstdue} کو واجب الادا ہوگی اور اس کے بعد ہر قسط ہر ماہ اسی تاریخ تک ادا کی جائے گی۔",
+  "4۔ اگر خریدار کسی قسط کی ادائیگی میں تاخیر کرے تو فروخت کنندہ کو حق ہوگا کہ وہ خریدار اور ضامنوں سے بقایا رقم کا مطالبہ کرے۔",
+  "5۔ ضامن اقرار کرتے ہیں کہ خریدار کی طرف سے ادائیگی نہ ہونے کی صورت میں وہ بھی بقایا رقم کی ادائیگی کے ذمہ دار ہوں گے۔",
+  "6۔ ہر قسط کی ادائیگی پر رسید حاصل کرنا خریدار کی ذمہ داری ہے۔",
+  "7۔ فریقین نے اس معاہدے کو پڑھ اور سمجھ لیا ہے اور تمام شرائط اپنی رضامندی سے قبول کی ہیں۔"
+ ],
+ "signatures": [
+  "Buyer Signature",
+  "Guarantor 1 Signature",
+  "Guarantor 2 Signature",
+  "Khan Trade (Authorized)"
+ ],
+ "blank": "________"
+}
