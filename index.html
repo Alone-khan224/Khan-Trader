@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHAN TRADE - Installment Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32.png">
+<link rel="icon" href="/static/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="manifest" href="/static/manifest.webmanifest">
+<meta name="theme-color" content="#111111">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <div class="login-welcome">
+    <div class="welcome-kicker"><span></span> KHAN TRADE</div>
+    <h1>Welcome to<br><em>Smart Shopping.</em></h1>
+    <p>Your trusted installment management system for mobiles, refrigerators, air conditioners and LED TVs.</p>
+    <div class="welcome-products" aria-label="Installment products">
+      <span>Mobiles</span><i></i><span>Refrigerators</span><i></i><span>Air Conditioners</span><i></i><span>LED TVs</span>
+    </div>
+  </div>
+  <form id="loginForm" class="login-card" autocomplete="on">
+    <div class="login-card-head">
+      <img class="logo-img" src="/static/logo.png" alt="Khan Traders">
+      <div class="login-eyebrow">WELCOME BACK</div>
+      <h2>Sign in</h2>
+      <p>Access your business dashboard</p>
+    </div>
+    <div id="loginMsg" class="alert hidden"></div>
+    <label>Username<input name="username" autocomplete="username" placeholder="Enter your username" required autofocus></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required></label>
+    <button class="btn primary block">Sign in to your account <span aria-hidden="true">→</span></button>
+    <div class="login-secure"><span></span> Secure business access</div>
+  </form>
+</div>
+
+<div id="shell" class="shell hidden">
+  <aside id="side" class="side">
+    <div class="brand"><img class="logo-img sm" src="/static/logo-sm.png" alt="Khan Traders"><div><b>KHAN TRADE</b><small>Installment System</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot"><span id="who"></span><button id="logout" class="btn ghost sm">Log out</button></div>
+  </aside>
+  <div class="main">
+    <header class="top noprint">
+      <button id="burger" class="btn ghost" aria-label="Menu">&#9776;</button>
+      <div id="pageTitle" class="page-title"></div>
+      <div class="today" id="today"></div>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<div id="modalRoot"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+<script src="/static/app2.js"></script>
+</body>
+</html>
